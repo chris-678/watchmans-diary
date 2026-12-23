@@ -1,0 +1,13 @@
+{
+  "description": "The Watchman's Diary \u2014 WCCRM church management (evangelism, newcomer registration, missionary management, pastoral follow-up). Zero-dependency Node.js production build.",
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "watchmans-diary",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/acceptance.test.js && node tests/session-check.test.js && node tests/ui.test.js"
+  },
+  "version": "1.0.0"
+}

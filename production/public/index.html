@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#182F38">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="The Watchman's Diary — evangelism, newcomer registration and pastoral follow-up.">
+<title>The Watchman's Diary</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="theme-init.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div id="shell" class="shell" hidden>
+  <header class="topbar">
+    <!-- BRANDING: emblem.svg is local placeholder artwork. When the church
+         supplies the official logo file, replace emblem.svg (same filename)
+         — no other change needed. -->
+    <div class="wordmark" aria-label="The Watchman's Diary">
+      <img class="topbar-emblem" src="emblem.svg" alt="" aria-hidden="true">
+      <span class="wordmark-text">The Watchman's Diary</span>
+    </div>
+    <div class="topbar-actions">
+      <a class="church-link" href="https://wccrm.skillzversity.com">Church website</a>
+      <span id="topbar-user" class="topbar-user"></span>
+      <button id="topbar-signout" type="button" class="btn btn-ghost btn-small">Sign out</button>
+    </div>
+  </header>
+  <div id="offline-bar" class="offline-bar" role="status" hidden>
+    <span>You appear to be offline. Anything you type stays on this screen — reconnect, then try saving again.</span>
+    <button type="button" class="btn btn-secondary btn-small" id="offline-retry">Try again</button>
+  </div>
+  <nav id="sidebar" class="sidebar" aria-label="Main navigation"></nav>
+  <main id="main" class="main" tabindex="-1"></main>
+  <nav id="bottomnav" class="bottomnav" aria-label="Main navigation"></nav>
+</div>
+<div id="auth-root" class="auth-root" hidden></div>
+<div id="modal-root"></div>
+<div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+<noscript><p class="noscript">The Watchman's Diary needs JavaScript enabled to sign you in and load your work.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

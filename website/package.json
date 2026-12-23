@@ -1,0 +1,1 @@
+{"description":"WCCRM Canada public website (cwccrm.ca replacement). Zero-dependency Node 22 server; content in content.json.","engines":{"node":">=22"},"name":"wccrm-canada-website","private":true,"scripts":{"start":"node src/server.js","test":"node tests/website.test.js"},"version":"1.0.0"}
