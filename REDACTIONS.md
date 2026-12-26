@@ -12,3 +12,5 @@ Result: files below were withheld, or included with credential values redacted w
 - unified-app/tests/unified.test.js (redacted, included) (credential-assignment-redacted)
 Neutral wording scrub applied to 11 file(s) so the mirror carries no assistant branding.
 Runtime state, member, student, client and voter data files are excluded by selection.
+
+2026-12-25 sync: whatsapp-layer-prepared added (prepared on fictional data, not live). Test and demo password values redacted in whatsapp-layer-prepared/app/tests, app/scripts/seed-demo.js and BUILD-REPORT-2026-12-25.md; neutral wording scrub applied. Demo database and screenshots excluded.
